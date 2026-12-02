@@ -1,0 +1,14 @@
+{
+  "name": "gallery-rig-lab",
+  "description": "A follow spot and the picture it leaves on a sixteen by nine screen.",
+  "version": "3.4.4",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "devDependencies": {
+    "mocha": "11.8.0"
+  },
+  "scripts": {
+    "test": "mocha --require ./spec/helpers/spec-helper.js spec/gl-matrix --timeout 20000"
+  }
+}
